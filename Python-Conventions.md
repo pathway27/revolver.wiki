@@ -1,8 +1,15 @@
-### Folder Structure
+## Folder Structure
 
 ```
-/revolver
-	/revolver
+/revolver -- top 'application name' level folder
+	README.md
+	LICENSE.md
+	setup.py
+
+	/revolver -- code of application
+		__init__.py # version info, entry point?
+		revolver.py
+		release.py # update version, push to github, pypi, create exes
 		/parser
 			__init__.py
 			eparser.py
@@ -10,18 +17,19 @@
 		/ui
 			__init__.py
 			ui.py
-			autocompleteentry.py
+			autocomplete_entry.py
 			config.ini
 		/evolve-bjects
 			__init__.py
 			egame.py
-		__init__.py # version info
-		revolver.py
+
 	/docs
       /wiki -- submodule
       generated_docs
-    README.md
-	requirements.txt
-    LICENSE.md
-    setup.py
+	/tests
 ```
+
+## Semantic Versioning
+
+
+Most python applications seem to have one place for version, in setup.py.
