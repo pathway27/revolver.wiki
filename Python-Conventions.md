@@ -31,5 +31,8 @@
 
 ## Semantic Versioning
 
-
 Most python applications seem to have one place for version, in setup.py.
+
+## imports
+
+Import are possible with folders with `__init__.py` (modules).
