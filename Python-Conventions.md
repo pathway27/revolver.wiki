@@ -36,3 +36,11 @@ Most python applications seem to have one place for version, in setup.py.
 ## imports
 
 Import are possible with folders with `__init__.py` (modules).
+
+## Testing
+
+`https://docs.python.org/3/library/unittest.html`
+
+The unittest module is used. Using auto discovery to run all the tests from the root of the directory.
+
+`python -m unittest`
