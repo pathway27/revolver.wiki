@@ -20,3 +20,14 @@ Use github API
 2.  Compare current version to latest/first tag?
 3.  if greater, replace complete with tarball?
 4.  if git tree included use diff and patch
+
+## Auto complete Widgets
+
+### Autocomplete Entry
+
+An entry widget which spawns a listbox when typing something.
+
+### Autocomplete Combo/Select
+
+An combo box with an entry widget embedded that filters the box.
+Inspired by the jquery widget select2.
